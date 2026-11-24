@@ -1,6 +1,6 @@
 Welcome to the BradADDay wiki!
 
-Here is where I compile information on computing and other methods I repeat frequently.
+Here is where I compile information on computing and other methods that may be useful frequently.
 
 ## Software
 
