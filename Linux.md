@@ -113,15 +113,14 @@ polkit.addRule(function(action, subject) {
         return polkit.Result.YES;
     }
 });
+```
 
 ## Test hibernate
 
-Run
+Run 
 
 ```
 sudo systemctl hibernate
 ```
 
 to test the hibernate functionality.
-
-```
