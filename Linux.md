@@ -1,6 +1,8 @@
 # Introduction
 
-Here is where I store information on useful tricks and tips for linux.
+Here is a collection of useful tips and tricks for Linux operating systems.
+
+I currently use Linux Mint 22.3 x86_64.
 
 # How to enable hibernate in Linux Mint
 
