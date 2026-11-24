@@ -4,6 +4,6 @@ Here is where I compile information on computing and other methods I repeat freq
 
 # Software
 
-#### [Linux](https://github.com/BradADDay/BradADDay/wiki/Linux)
+### [[Linux]](https://github.com/BradADDay/BradADDay/wiki/Linux)
 
 Information on how to achieve certain things in the Linux operating system.
