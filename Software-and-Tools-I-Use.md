@@ -1,4 +1,4 @@
-# Operating System
+## Operating System
 
 ```
             _.-ppOOOOOOqq-._                OS: Linux Mint 22.3 x86_64
@@ -24,6 +24,14 @@
                                             Disk (/): 318.00 GiB / 550.05 GiB (58%) - ext4
 ```
 
-# Software
+## Software
 
+### Programming
 
+I use [VSCodium](https://vscodium.com/), a set of open-source VS Code binaries, as my IDE. This has full support for VS Code extensions of which I use:
+
+- [CSV Clearview](https://open-vsx.org/vscode/item?itemName=vinuthomas.csv-clearview) - View csv documents
+- [Quarto](https://open-vsx.org/vscode/item?itemName=quarto.quarto) - Edit and compiling quarto documents
+- [SSH Explorer](https://open-vsx.org/vscode/item?itemName=quanticware.vscodium-ssh-explorer) - Edit files on a remote server
+- [Julia](https://open-vsx.org/vscode/item?itemName=julialang.language-julia) - Support for the Julia programming language
+- [Purple VSCode Themes](https://open-vsx.org/vscode/item?itemName=MeinhartThomas.purple-vscode-themes) - A nice collection of themes for VSCode
