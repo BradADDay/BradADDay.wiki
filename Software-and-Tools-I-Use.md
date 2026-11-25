@@ -35,3 +35,10 @@ I use [VSCodium](https://vscodium.com/), a set of open-source VS Code binaries, 
 - [SSH Explorer](https://open-vsx.org/vscode/item?itemName=quanticware.vscodium-ssh-explorer) - Edit files on a remote server
 - [Julia](https://open-vsx.org/vscode/item?itemName=julialang.language-julia) - Support for the Julia programming language
 - [Purple VSCode Themes](https://open-vsx.org/vscode/item?itemName=MeinhartThomas.purple-vscode-themes) - A nice collection of themes for VSCode
+
+### Writing
+
+I take lab and project notes using [Quarto](https://quarto.org/), an open-source scientific and technical publishing system. I write these documents within VSCodium and compile them using the Ubuntu/Debian installation.
+
+I use the [MiKTeX](https://miktex.org/) distribution of LaTeX for all scientific writing and [TexMaker](https://www.xm1math.net/texmaker/) to edit these documents.
+
