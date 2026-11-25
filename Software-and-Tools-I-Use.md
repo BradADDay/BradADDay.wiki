@@ -38,7 +38,14 @@ I use [VSCodium](https://vscodium.com/), a set of open-source VS Code binaries, 
 
 ### Writing
 
-I take lab and project notes using [Quarto](https://quarto.org/), an open-source scientific and technical publishing system. I write these documents within VSCodium and compile them using the Ubuntu/Debian installation.
+- [Quarto](https://quarto.org/): An open-source scientific and technical publishing system. I write my lab and project notes using Quarto in VSCodium and compile them using the Ubuntu/Debian installation.
+- [MiKTeX](https://miktex.org/): The distribution of LaTeX I use for all scientific writing
+- [TexMaker](https://www.xm1math.net/texmaker/): An open-source latex document editor.
+- [Zotero](https://www.zotero.org/): A reference manager and document viewer which I use to organise the bibliography for my projects.
 
-I use the [MiKTeX](https://miktex.org/) distribution of LaTeX for all scientific writing and [TexMaker](https://www.xm1math.net/texmaker/) to edit these documents.
+### Illustration and plotting
+
+I use the open-source vector graphics program [Inkscape](https://inkscape.org/) to produce all of my scientific illustrations. 
+
+I also use a combination of python's [matplotlib](https://matplotlib.org/) and Julia's [Plots.jl](https://docs.juliaplots.org/stable/) to produce any scientific plots.
 
