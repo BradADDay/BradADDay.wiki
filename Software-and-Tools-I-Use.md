@@ -1,13 +1,13 @@
 ## Operating System
 
 ```
-            _.-ppOOOOOOqq-._                OS: Linux Mint 22.3 x86_64
-         .oOOOOPPPPPPPPPPOOOOo.             Host: Vivobook_ASUSLaptop M1605YA_M1605YA (1.0)
-      .oOOOO.=oOOOOOOOOOOo=.OOOOo.          Kernel: Linux 6.8.0-151-generic
-    .:OOO.=oOOOOOOOOOOOOOOOOo=.OOO:.        Uptime: 2 days, 23 hours, 14 mins
-   .OOO.OOOOOOOOOOOOOOOOOOOOOOOO.OOO.       Packages: 7 (appimage), 3397 (dpkg), 14 (flatpak), 16 (snap)
-  .OOO.OO    OOO:´   `::´    `:OOO.OO:      Shell: bash 5.2.21
- .OOO.OOO    OO                OOO.OOO:     Display (AUOA5AB): 1920x1200 @ 1.25x in 16", 60 Hz *
+            _.-ppOOOOOOqq-._                
+         .oOOOOPPPPPPPPPPOOOOo.             
+      .oOOOO.=oOOOOOOOOOOo=.OOOOo.          
+    .:OOO.=oOOOOOOOOOOOOOOOOo=.OOO:.        OS: Linux Mint 22.3 x86_64
+   .OOO.OOOOOOOOOOOOOOOOOOOOOOOO.OOO.       Host: Vivobook_ASUSLaptop M1605YA_M1605YA (1.0)
+  .OOO.OO    OOO:´   `::´    `:OOO.OO:      Kernel: Linux 6.8.0-151-generic
+ .OOO.OOO    OO                OOO.OOO:     Shell: bash 5.2.21
  OOO.OOOO    OO    oo    oo    OOOO.OOO     Desktop Environment: Cinnamon 6.6.9
 :OOO:OOOO    OO    OO    OO    OOOO:OOO:    Window Manager: Muffin (X11)
 :OOO:OOOO    OO    OO    OO    OOOO:OOO:    WM Theme: myTheme (Mint-Y)
@@ -16,15 +16,26 @@
  'OOO'OOO    'OOOOOOOOOOOO'    OOOO'OOO     Font: Ubuntu (10pt) [GTK2/3/4]
   'OOO'OOO                    .OOO'OOO'     Cursor: Bibata-Original-Classic (20px)
    'OOO'OOOO:ooooooooooooooo:OOOO'OOO'      Terminal: GNOME Terminal 3.52.0
-    ':OOOo'=OOOOOOOOOOOOOOOOO='oOOO:'       Terminal Font: DejaVu Sans Mono (10pt)
-      ':OOOOo'=OOOOOOOOOOO='oOOOO:'         CPU: AMD Ryzen 7 7730U (16) @ 4.55 GHz
-         ``-OOOOooooooooooOOOO-´´           GPU: AMD Barcelo [Integrated]
-             ```-=:OOOO:=-´´´               Memory: 12.01 GiB / 15.03 GiB (80%)
-                                            Swap: 7.70 GiB / 20.00 GiB (39%)
-                                            Disk (/): 318.00 GiB / 550.05 GiB (58%) - ext4
+    ':OOOo'=OOOOOOOOOOOOOOOOO='oOOO:'       
+      ':OOOOo'=OOOOOOOOOOO='oOOOO:'         
+         ``-OOOOooooooooooOOOO-´´           
+             ```-=:OOOO:=-´´´               
+                                            
+                                            
 ```
 
 ## Software
+
+### Browsing
+
+I use [Zen Browser](https://zen-browser.app/), a privacy and productivity focused browser with a few extensions:
+
+- [Auto Tab Discard](https://webextension.org/listing/tab-discard.html) - Unload tabs
+- Startpage search engine
+- [Ublock origin](https://ublockorigin.com/) - Ad blocking
+- [Zotero connector](https://www.zotero.org/) - Easily save documents to the Zotero reference manager
+
+I also used [this guide](https://gist.github.com/omniscientpolymath/ae1a5579b3584ae3f5d865c0f760a2ae) to configure zen browser to maximise performance.
 
 ### Programming
 
