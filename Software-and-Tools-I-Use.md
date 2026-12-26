@@ -30,9 +30,9 @@
 
 I use [Zen Browser](https://zen-browser.app/), a privacy and productivity focused browser with a few extensions:
 
-- [Auto Tab Discard](https://webextension.org/listing/tab-discard.html) - Unload tabs
+- [Auto Tab Discard](https://webextension.org/listing/tab-discard.html) - Unload tabs to save RAM
 - Startpage search engine
-- [Ublock origin](https://ublockorigin.com/) - Ad blocking
+- [Ublock origin](https://ublockorigin.com/) - Ad blocking for smoother browsing
 - [Zotero connector](https://www.zotero.org/) - Easily save documents to the Zotero reference manager
 
 I also used [this guide](https://gist.github.com/omniscientpolymath/ae1a5579b3584ae3f5d865c0f760a2ae) to configure zen browser to maximise performance.
